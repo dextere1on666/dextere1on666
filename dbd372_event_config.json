@@ -1,13 +1,16 @@
 {
   "active": "Winter",
-  "specialEventsContent.json": [
-    {
-      "eventId": "Winter2019",
-      "startTime": "2020-01-01T00:00:00Z",
-      "mainEndTime": "2099-01-01T00:00:00Z",
-      "postEndTime": "2099-01-01T00:00:00Z"
-    }
-  ],
+  "winterDecorations": true,
+  "specialEventsContent.json": {
+    "specialEvents": [
+      {
+        "eventId": "Winter2018",
+        "startTime": "2020-01-01T00:00:00Z",
+        "mainEndTime": "2099-01-01T00:00:00Z",
+        "postEndTime": "2099-01-01T00:00:00Z"
+      }
+    ]
+  },
   "bonusPointEventsContent.json": {
     "bonusPointEvents": [
       {
@@ -23,7 +26,7 @@
     "schedule": [
       {
         "description": "Winter local schedule",
-        "linked_event_id": "Winter2019",
+        "linked_event_id": "Winter2018",
         "start_date": "2020-01-01T00:00:00Z",
         "end_date": "2099-01-01T00:00:00Z",
         "priority": 100,
