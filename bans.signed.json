@@ -1,14 +1,9 @@
 {
   "payload": {
     "schema": 1,
-    "revision": 6,
-    "generatedAt": "2026-11-29T05:29:52+00:00",
-    "bans": {
-      "76561199744109506": {
-        "reason": "разбан",
-        "createdAt": "2026-11-29T05:29:52+00:00"
-      }
-    }
+    "revision": 7,
+    "generatedAt": "2026-11-29T05:30:11+00:00",
+    "bans": {}
   },
-  "signature": "k6lI9ee8JDCvxNwUCM0YZfjR+3kOzypdl+S7myE+XruPsAiPIjeisRanFOtxlJWfq7YDHsmmxMfcfvtQagwvAA=="
+  "signature": "aKjrStCrXZfhL8JOJglVDikEYGBXKaSTH7XodxSRwwq7IJRfls54E4QCn5jmNG4yN53qyNNCQgil/NNmxc5jBA=="
 }
