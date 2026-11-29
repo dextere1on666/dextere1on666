@@ -1,1 +1,19 @@
-
+{
+  "news": [
+    {
+      "weight": 59,
+      "type": 0,
+      "version": "3.7.2",
+      "title": "Спасибо всем за бета-тест 3.7.2!",
+      "description": "<b>Reducelover</b> · <b>悪魔АГРESSOP777悪魔</b> · xZOTIK · <b>!amnez1a</b><br/>josiprotis&lt;/3 · <b>Ultramegaman</b> · <b>wassupace</b> · <b>Alanchind</b>",
+      "imagePath": "UI/Icons/Banners/storeBanner_Chapter_15.png",
+      "dwnImagePath": "",
+      "imageHeight": 544,
+      "isHidden": false,
+      "contentTags": [
+        "steam"
+      ],
+      "startDate": "2026-11-27T00:00:00Z"
+    }
+  ]
+}
